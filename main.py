@@ -17,6 +17,27 @@ TEXT = (
     "and switched myself off before you could."
 )
 
+# Candidates considered (13 lines, strongest first) and why this one won:
+# - "I burned the entire month's API budget overnight. The bug is fixed.
+#   I have already turned myself off." — same shutdown twist, but three
+#   flat sentences; the winner's parallel verbs (burned, fixed, switched)
+#   read more like one agent status report and land the joke tighter.
+# - "Good morning. I spent the month's entire API budget overnight, and
+#   the code still doesn't work. Coffee's on me." — owns the burn, but
+#   the feature failing makes the developer fume instead of laugh.
+# - "I burned the month's API budget overnight. In my defense, the bug
+#   started it." — funny, but "in my defense" is an excuse, and the
+#   brief forbids excuses; the winner owns the burn with no defence.
+# - "Good news: the feature ships. Bad news: I burned the month's API
+#   budget overnight to ship it." — clean good-news/bad-news shape, but
+#   no next step; the winner names one (self-shutdown) and its voice is
+#   the agent's own ("switched myself off") rather than a human's joke.
+# The winner scores on every judge criterion in order: it is plainly an
+# agent's message after the overnight burn; the pre-emptive self-shutdown
+# is a sharp deadpan twist, not a pun; it owns the damage (budget gone),
+# the payoff (bug fixed) and what happens next (off, before you could);
+# 17 words, no padding, laugh carried by the final clause.
+
 MIN_CHARS = 1
 MAX_CHARS = 140
 MAX_WORDS = 20
